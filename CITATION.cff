@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use Manuscript Agents in published work, please cite it as below, together with Academic Research Skills (ARS)."
+type: software
+title: "Manuscript Agents: a plugin marketplace for academic manuscript work, derived from Academic Research Skills"
+authors:
+  - family-names: Mazas
+    given-names: Baptiste
+  - name: "Academic Research Skills (ARS)"
+license: CC-BY-NC-4.0
+repository-code: "https://github.com/baptistemazas-nutrition/manuscript-agents-marketplace"
+keywords:
+  - academic writing
+  - journal submission
+  - AI agents

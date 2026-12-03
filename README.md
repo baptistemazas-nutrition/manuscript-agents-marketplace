@@ -41,6 +41,12 @@ See `manuscript-agents/skills/journal-submission/references/researcher_workflow_
 
 Each person can tweak their own installed copy, **and** share improvements back via pull request. See **[CONTRIBUTING.md](CONTRIBUTING.md)** — please read the *Validation rules* there before submitting (a few formatting rules keep the plugin installable).
 
+## How to cite
+
+Mazas B., Academic Research Skills (ARS). Manuscript Agents [software]. 2026. https://github.com/baptistemazas-nutrition/manuscript-agents-marketplace
+
+The [CITATION.cff](CITATION.cff) file holds this information for reference managers such as Zotero; on GitHub, the "Cite this repository" button formats it (APA, BibTeX). The code is archived long-term by [Software Heritage](https://archive.softwareheritage.org/browse/origin/?origin_url=https://github.com/baptistemazas-nutrition/manuscript-agents-marketplace).
+
 ## Provenance & license
 
 Derived from **Academic Research Skills (ARS)**, licensed **CC BY-NC 4.0** — non-commercial use, with attribution. The `journal-submission` skill and the 360° references are additions in this fork, © 2026 Baptiste Mazas, released under the same CC BY-NC 4.0 license. See [LICENSE](LICENSE).
